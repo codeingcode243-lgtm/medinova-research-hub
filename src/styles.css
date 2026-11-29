@@ -239,7 +239,7 @@
 .wordmark-name {
   font-size: 0.92rem;
   font-weight: 720;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
 }
 
 .wordmark-ai {
@@ -354,7 +354,7 @@
   color: var(--color-primary);
   font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   text-transform: uppercase;
 }
 
@@ -421,7 +421,7 @@
 }
 
 .primary-link:hover {
-  background: color-mix(in oklab, var(--color-primary) 88%, black);
+  filter: brightness(0.94);
 }
 
 .text-link {
@@ -1122,6 +1122,5 @@
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
-  }
   }
 }

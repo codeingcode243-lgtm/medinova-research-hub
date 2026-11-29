@@ -12,7 +12,7 @@ import {
   ScanSearch,
   Scale,
 } from "lucide-react";
-import researchTeamImage from "@/assets/medinova-research-team.jpg";
+import researchTeamImage from "@/assets/medinova-research-team-clean.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
